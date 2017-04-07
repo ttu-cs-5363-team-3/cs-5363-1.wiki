@@ -1,4 +1,4 @@
 Here you'll find our design for VolunteerMe
 
-# Design documents:
+## Design documents:
 * [[Project Definition|Project Definition]]
