@@ -14,6 +14,6 @@ In VolunteerMe, a Project consists of
 1. **Number of volunteers needed (required)**
 1. **Maximum number of volunteers (optional)**
     * Some events can only make use of so many volunteers
-1. Skills needed (list; optional)
+1. **Skills needed (list; optional)**
     * At this point this list will be free-form, but in the future we might define some common ones (or let organizations define specific skills)
     * A future enhancement would be to tie the skills to the volunteer numbers (e.g. we need 3 set-up people, 4 booth attendants, and 3 to help take things down)
