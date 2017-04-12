@@ -8,12 +8,9 @@ In VolunteerMe, a Project consists of
 1. **Description (required)**
     * Tells what the project is about
 1. ***Location**
-1. **Start date (required)**
-1. ***Start time (optional)** (Projects that aren't tied to events won't require a time)
-1. **End date (required)**
+1. **Start date/time (required)**
+1. **End date/time (required)**
     * Must not be earlier than the start date
-1. ***End time (optional)**
-    * If the project is for a single day, this must be later than the start time
 1. **Number of volunteers needed (required)**
 1. **Maximum number of volunteers (optional)**
     * Some events can only make use of so many volunteers
