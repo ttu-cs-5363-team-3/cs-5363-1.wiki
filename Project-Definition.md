@@ -7,6 +7,7 @@ In VolunteerMe, a Project consists of
     * Must be unique among all the organization's projects; otherwise volunteers will have trouble finding the correct one
 1. **Description (required)**
     * Tells what the project is about
+1. ***Location**
 1. **Start date (required)**
 1. ***Start time (optional)** (Projects that aren't tied to events won't require a time)
 1. **End date (required)**
